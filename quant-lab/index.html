@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Tickbook · Quant developer lab</title>
+<link rel="icon" href="icon.svg"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#102e2a">
+<link rel="stylesheet" href="style.css">
+<script defer src="lessons.js"></script><script defer src="guide.js"></script><script defer src="lab.js"></script></head>
+<body>
+<header>
+<button id="open" aria-label="Browse course"><svg viewBox="0 0 20 20" width="19" height="19" stroke="currentColor" stroke-width="1.7"><path d="M1 4H19M1 10H14M1 16H19"/></svg><span>Course</span></button>
+<strong><img src="icon.svg" width="33" height="33" alt="">Tickbook</strong>
+<div id="progress"><small id="count"></small><progress max="72" value="0"></progress></div>
+<button id="help">Docs</button><button id="tools">My work</button>
+</header>
+<main><div class="heading"><div><div class="eyebrow" id="meta"></div><h1></h1></div><div class="nav"><button id="back" aria-label="Previous lesson">←</button><b id="day"></b><button id="next" aria-label="Next lesson">→</button></div></div>
+<nav><button data-tab="learn" class="active">Lesson</button><button data-tab="lab">Notebook</button></nav>
+<div id="layout"><section id="learn"></section><section id="lab"><div class="bar"><b>Notebook</b><small id="runtime"></small><div class="grow"></div><button id="stop">Restart</button><button id="add">＋ Cell</button></div>
+<div id="cells"></div><p class="sub" id="foot"></p></section></div>
+</main>
+<dialog id="modal"><div class="bar"><h2 id="mt"></h2><div class="grow"></div><button id="close" aria-label="Close">✕</button></div><div id="content"></div></dialog>
+<noscript>Enable JavaScript to open the notebook.</noscript>
+</body></html>
